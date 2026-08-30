@@ -1,0 +1,9 @@
+streamlit
+ultralytics
+opencv-python
+numpy
+pillow
+pandas
+folium
+streamlit-folium
+reportlab
